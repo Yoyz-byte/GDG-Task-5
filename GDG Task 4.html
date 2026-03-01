@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> GDG Fourth Task</title>
+        <style>
+            form {
+                display: flex;
+                flex-direction: column;
+                margin: 50px auto;
+                width: 50%;
+                padding: 15px;
+                border: 2px solid green;
+                border-radius: 5px;
+            }
+            input {
+                padding: 5px;
+                border-radius: 5px;
+                margin: 10px;
+            }
+            button {
+                width: 40%;
+                padding: 5px;
+                margin: 2px auto;
+            }
+            button:hover {
+                background-color: white;
+                color: red;
+            }
+            #output {
+                margin: 10px 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <form id="form">
+            <input type="text" id="names" placeholder="Enter your name">
+            <button type="submit" id="btn">Submit</button>
+        </form>
+        <p> The list of the entered names are: </p>
+        <p id="output"></p>  
+        <script src="GDG Task4.js"></script>
+    </body>
+</html>
